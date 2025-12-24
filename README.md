@@ -1,0 +1,2 @@
+- This project showcases how linked list works and what different operations can be performed on it
+- To run the code, install compiler for and C++ and compile hms.cpp file using this command: "g++ hms.cpp -o hms". Then run it using "./hms.exe"
